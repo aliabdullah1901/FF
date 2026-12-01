@@ -1,0 +1,1454 @@
+{
+  "scraped_at": "2026-11-17T15:33:25.044Z",
+  "total_regions_checked": 67,
+  "regions_with_60_plus_60": [
+    "tr"
+  ],
+  "details_by_region": {
+    "am": {
+      "region_name": "Armenia",
+      "currency": null,
+      "packages_60uc": [],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "au": {
+      "region_name": "Australia",
+      "currency": "AUD",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "bd": {
+      "region_name": "Bangladesh",
+      "currency": "BDT",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "kh": {
+      "region_name": "Cambodia",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "hk": {
+      "region_name": "Hong Kong",
+      "currency": "HKD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "id": {
+      "region_name": "Indonesia",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "jp": {
+      "region_name": "Japan",
+      "currency": null,
+      "packages_60uc": [],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "kg": {
+      "region_name": "Kyrgyzstan",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "kz": {
+      "region_name": "Kazakhstan",
+      "currency": "KZT",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "la": {
+      "region_name": "Laos",
+      "currency": "LAK",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "mm": {
+      "region_name": "Myanmar",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "my": {
+      "region_name": "Malaysia",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "nz": {
+      "region_name": "New Zealand",
+      "currency": "NZD",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ph": {
+      "region_name": "Philippines",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "pk": {
+      "region_name": "Pakistan",
+      "currency": "PKR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "kr": {
+      "region_name": "South Korea",
+      "currency": null,
+      "packages_60uc": [],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "lk": {
+      "region_name": "Sri Lanka",
+      "currency": "LKR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "sg": {
+      "region_name": "Singapore",
+      "currency": "SGD",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "th": {
+      "region_name": "Thailand",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "tw": {
+      "region_name": "Taiwan",
+      "currency": null,
+      "packages_60uc": [],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "uz": {
+      "region_name": "Uzbekistan",
+      "currency": "UZS",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "at": {
+      "region_name": "Austria",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "az": {
+      "region_name": "Azerbaijan",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "be": {
+      "region_name": "Belgium",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "dk": {
+      "region_name": "Denmark",
+      "currency": "DKK",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "fi": {
+      "region_name": "Finland",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "fr": {
+      "region_name": "France",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "de": {
+      "region_name": "Germany",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "gb": {
+      "region_name": "Great Britain",
+      "currency": "GBP",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ge": {
+      "region_name": "Georgia",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "it": {
+      "region_name": "Italy",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "nl": {
+      "region_name": "Netherlands",
+      "currency": "EUR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "no": {
+      "region_name": "Norway",
+      "currency": "NOK",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "pl": {
+      "region_name": "Poland",
+      "currency": "PLN",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ro": {
+      "region_name": "Romania",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ru": {
+      "region_name": "Russia",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ch": {
+      "region_name": "Switzerland",
+      "currency": "CHF",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "es": {
+      "region_name": "Spain",
+      "currency": "EUR",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "se": {
+      "region_name": "Sweden",
+      "currency": "SEK",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "tr": {
+      "region_name": "Türkiye",
+      "currency": null,
+      "packages_60uc": [
+        "600 + 600 100%",
+        "60 + 60 100%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": true,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ua": {
+      "region_name": "Ukraine",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "br": {
+      "region_name": "Brazil",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "cl": {
+      "region_name": "Chile",
+      "currency": "CLP",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "co": {
+      "region_name": "Colombia",
+      "currency": "COP",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "mx": {
+      "region_name": "Mexico",
+      "currency": "MXN",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "pe": {
+      "region_name": "Peru",
+      "currency": "PEN",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "dz": {
+      "region_name": "Algeria",
+      "currency": "DZD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "bh": {
+      "region_name": "Bahrain",
+      "currency": "BHD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "eg": {
+      "region_name": "Egypt",
+      "currency": "EGP",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "il": {
+      "region_name": "Israel",
+      "currency": "ILS",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "iq": {
+      "region_name": "Iraq",
+      "currency": "IQD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "jo": {
+      "region_name": "Jordan",
+      "currency": "JOD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ke": {
+      "region_name": "Kenya",
+      "currency": "KES",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "kw": {
+      "region_name": "Kuwait",
+      "currency": "KWD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ly": {
+      "region_name": "Libya",
+      "currency": "LYD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ma": {
+      "region_name": "Morocco",
+      "currency": "MAD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "mu": {
+      "region_name": "Mauritius",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "om": {
+      "region_name": "Oman",
+      "currency": "OMR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ps": {
+      "region_name": "Palestinian territories",
+      "currency": "ILS",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "qa": {
+      "region_name": "Qatar",
+      "currency": "QAR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "sa": {
+      "region_name": "Saudi Arabia",
+      "currency": "SAR",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "za": {
+      "region_name": "South Africa",
+      "currency": null,
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "tn": {
+      "region_name": "Tunisia",
+      "currency": "TND",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ae": {
+      "region_name": "United Arab Emirates",
+      "currency": "AED",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ye": {
+      "region_name": "Yemen",
+      "currency": "USD",
+      "packages_60uc": [
+        "60",
+        "600 + 60 10%",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "ca": {
+      "region_name": "Canada",
+      "currency": "CAD",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    },
+    "us": {
+      "region_name": "United States",
+      "currency": "USD",
+      "packages_60uc": [
+        "600 + 60 10%",
+        "60",
+        "6000 + 2100 35%",
+        "36000 + 12600 35%",
+        "60000 + 21000 35%"
+      ],
+      "has_60_plus_60": false,
+      "subscriptions": {
+        "prime": {
+          "price": null,
+          "raw": null
+        },
+        "prime_plus": {
+          "price": null,
+          "raw": null
+        }
+      }
+    }
+  }
+}

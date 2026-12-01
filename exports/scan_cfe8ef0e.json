@@ -1,0 +1,1466 @@
+{
+  "scanId": "scan_cfe8ef0e",
+  "startedAt": "2026-11-28T11:26:24.907Z",
+  "completedAt": "2026-11-28T11:26:29.817Z",
+  "status": "completed",
+  "totalRegions": 145,
+  "liveDiscoveredCount": 143,
+  "completedCount": 145,
+  "activeStoreCount": 93,
+  "errorCount": 0,
+  "match60Count": 1,
+  "match30Count": 1,
+  "csvFilename": "midasbuy_offers_2026-11-28T11-26-24_scan_cfe8ef0e.csv",
+  "results": [
+    {
+      "region_code": "af",
+      "region_name": "Afghanistan",
+      "currency": "AFN",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.743Z"
+    },
+    {
+      "region_code": "al",
+      "region_name": "Albania",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.729Z"
+    },
+    {
+      "region_code": "dz",
+      "region_name": "Algeria",
+      "currency": "DZD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.749Z"
+    },
+    {
+      "region_code": "ao",
+      "region_name": "Angola",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.120Z"
+    },
+    {
+      "region_code": "ar",
+      "region_name": "Argentina",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.125Z"
+    },
+    {
+      "region_code": "am",
+      "region_name": "Armenia",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.712Z"
+    },
+    {
+      "region_code": "au",
+      "region_name": "Australia",
+      "currency": "AUD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.690Z"
+    },
+    {
+      "region_code": "at",
+      "region_name": "Austria",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.673Z"
+    },
+    {
+      "region_code": "az",
+      "region_name": "Azerbaijan",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.607Z"
+    },
+    {
+      "region_code": "bs",
+      "region_name": "Bahamas",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.123Z"
+    },
+    {
+      "region_code": "bh",
+      "region_name": "Bahrain",
+      "currency": "BHD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.659Z"
+    },
+    {
+      "region_code": "bd",
+      "region_name": "Bangladesh",
+      "currency": "BDT",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.668Z"
+    },
+    {
+      "region_code": "bb",
+      "region_name": "Barbados",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.109Z"
+    },
+    {
+      "region_code": "by",
+      "region_name": "Belarus",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.637Z"
+    },
+    {
+      "region_code": "be",
+      "region_name": "Belgium",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.781Z"
+    },
+    {
+      "region_code": "bz",
+      "region_name": "Belize",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.249Z"
+    },
+    {
+      "region_code": "bj",
+      "region_name": "Benin",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.242Z"
+    },
+    {
+      "region_code": "bt",
+      "region_name": "Bhutan",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.774Z"
+    },
+    {
+      "region_code": "bo",
+      "region_name": "Bolivia",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.251Z"
+    },
+    {
+      "region_code": "ba",
+      "region_name": "Bosnia & Herzegovina",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.899Z"
+    },
+    {
+      "region_code": "bw",
+      "region_name": "Botswana",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.373Z"
+    },
+    {
+      "region_code": "br",
+      "region_name": "Brazil",
+      "currency": "BRL",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.078Z"
+    },
+    {
+      "region_code": "bn",
+      "region_name": "Brunei",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.499Z"
+    },
+    {
+      "region_code": "bg",
+      "region_name": "Bulgaria",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.187Z"
+    },
+    {
+      "region_code": "bf",
+      "region_name": "Burkina Faso",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.753Z"
+    },
+    {
+      "region_code": "kh",
+      "region_name": "Cambodia",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.400Z"
+    },
+    {
+      "region_code": "cm",
+      "region_name": "Cameroon",
+      "currency": "XAF",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.404Z"
+    },
+    {
+      "region_code": "ca",
+      "region_name": "Canada",
+      "currency": "CAD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.509Z"
+    },
+    {
+      "region_code": "cf",
+      "region_name": "Central African Republic",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.952Z"
+    },
+    {
+      "region_code": "cl",
+      "region_name": "Chile",
+      "currency": "CLP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.256Z"
+    },
+    {
+      "region_code": "co",
+      "region_name": "Colombia",
+      "currency": "COP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.327Z"
+    },
+    {
+      "region_code": "cr",
+      "region_name": "Costa Rica",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.856Z"
+    },
+    {
+      "region_code": "hr",
+      "region_name": "Croatia",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.383Z"
+    },
+    {
+      "region_code": "cy",
+      "region_name": "Cyprus",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.866Z"
+    },
+    {
+      "region_code": "cz",
+      "region_name": "Czech Republic",
+      "currency": "CZK",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.373Z"
+    },
+    {
+      "region_code": "dk",
+      "region_name": "Denmark",
+      "currency": "DKK",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.391Z"
+    },
+    {
+      "region_code": "do",
+      "region_name": "Dominican Republic",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.064Z"
+    },
+    {
+      "region_code": "ec",
+      "region_name": "Ecuador",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:25.983Z"
+    },
+    {
+      "region_code": "eg",
+      "region_name": "Egypt",
+      "currency": "EGP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.317Z"
+    },
+    {
+      "region_code": "sv",
+      "region_name": "El Salvador",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.088Z"
+    },
+    {
+      "region_code": "ee",
+      "region_name": "Estonia",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.602Z"
+    },
+    {
+      "region_code": "et",
+      "region_name": "Ethiopia",
+      "currency": "ETB",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "catalog",
+      "checked_at": "2026-11-28T11:26:26.512Z"
+    },
+    {
+      "region_code": "fj",
+      "region_name": "Fiji",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.195Z"
+    },
+    {
+      "region_code": "fi",
+      "region_name": "Finland",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.831Z"
+    },
+    {
+      "region_code": "fr",
+      "region_name": "France",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.753Z"
+    },
+    {
+      "region_code": "ge",
+      "region_name": "Georgia",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.765Z"
+    },
+    {
+      "region_code": "de",
+      "region_name": "Germany",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.779Z"
+    },
+    {
+      "region_code": "gb",
+      "region_name": "Great Britain",
+      "currency": "GBP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.758Z"
+    },
+    {
+      "region_code": "gr",
+      "region_name": "Greece",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.609Z"
+    },
+    {
+      "region_code": "gd",
+      "region_name": "Grenada",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.460Z"
+    },
+    {
+      "region_code": "gt",
+      "region_name": "Guatemala",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.514Z"
+    },
+    {
+      "region_code": "gy",
+      "region_name": "Guyana",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.515Z"
+    },
+    {
+      "region_code": "hn",
+      "region_name": "Honduras",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.518Z"
+    },
+    {
+      "region_code": "hk",
+      "region_name": "Hong Kong",
+      "currency": "HKD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.838Z"
+    },
+    {
+      "region_code": "hu",
+      "region_name": "Hungary",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.582Z"
+    },
+    {
+      "region_code": "is",
+      "region_name": "Iceland",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.579Z"
+    },
+    {
+      "region_code": "in",
+      "region_name": "India",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.637Z"
+    },
+    {
+      "region_code": "id",
+      "region_name": "Indonesia",
+      "currency": "IDR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.245Z"
+    },
+    {
+      "region_code": "ir",
+      "region_name": "Iran",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.656Z"
+    },
+    {
+      "region_code": "iq",
+      "region_name": "Iraq",
+      "currency": "IQD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.217Z"
+    },
+    {
+      "region_code": "ie",
+      "region_name": "Ireland",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.636Z"
+    },
+    {
+      "region_code": "il",
+      "region_name": "Israel",
+      "currency": "ILS",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.106Z"
+    },
+    {
+      "region_code": "it",
+      "region_name": "Italy",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.235Z"
+    },
+    {
+      "region_code": "jm",
+      "region_name": "Jamaica",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.721Z"
+    },
+    {
+      "region_code": "jp",
+      "region_name": "Japan",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.738Z"
+    },
+    {
+      "region_code": "jo",
+      "region_name": "Jordan",
+      "currency": "JOD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.196Z"
+    },
+    {
+      "region_code": "kz",
+      "region_name": "Kazakhstan",
+      "currency": "KZT",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.206Z"
+    },
+    {
+      "region_code": "ke",
+      "region_name": "Kenya",
+      "currency": "KES",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.375Z"
+    },
+    {
+      "region_code": "xk",
+      "region_name": "Kosovo",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.847Z"
+    },
+    {
+      "region_code": "kw",
+      "region_name": "Kuwait",
+      "currency": "KWD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.281Z"
+    },
+    {
+      "region_code": "kg",
+      "region_name": "Kyrgyzstan",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.307Z"
+    },
+    {
+      "region_code": "la",
+      "region_name": "Laos",
+      "currency": "LAK",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.401Z"
+    },
+    {
+      "region_code": "lv",
+      "region_name": "Latvia",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.417Z"
+    },
+    {
+      "region_code": "lb",
+      "region_name": "Lebanon",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.470Z"
+    },
+    {
+      "region_code": "ly",
+      "region_name": "Libya",
+      "currency": "LYD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.538Z"
+    },
+    {
+      "region_code": "lt",
+      "region_name": "Lithuania",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.509Z"
+    },
+    {
+      "region_code": "lu",
+      "region_name": "Luxembourg",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:26.971Z"
+    },
+    {
+      "region_code": "mo",
+      "region_name": "Macao",
+      "currency": "MOP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.398Z"
+    },
+    {
+      "region_code": "mg",
+      "region_name": "Madagascar",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.310Z"
+    },
+    {
+      "region_code": "my",
+      "region_name": "Malaysia",
+      "currency": "MYR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.907Z"
+    },
+    {
+      "region_code": "mv",
+      "region_name": "Maldives",
+      "currency": "MVR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.790Z"
+    },
+    {
+      "region_code": "ml",
+      "region_name": "Mali",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.333Z"
+    },
+    {
+      "region_code": "mt",
+      "region_name": "Malta",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.360Z"
+    },
+    {
+      "region_code": "mr",
+      "region_name": "Mauritania",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.660Z"
+    },
+    {
+      "region_code": "mu",
+      "region_name": "Mauritius",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.922Z"
+    },
+    {
+      "region_code": "mx",
+      "region_name": "Mexico",
+      "currency": "MXN",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.991Z"
+    },
+    {
+      "region_code": "md",
+      "region_name": "Moldova",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.001Z"
+    },
+    {
+      "region_code": "mc",
+      "region_name": "Monaco",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.457Z"
+    },
+    {
+      "region_code": "mn",
+      "region_name": "Mongolia",
+      "currency": "MNT",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.050Z"
+    },
+    {
+      "region_code": "me",
+      "region_name": "Montenegro",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.952Z"
+    },
+    {
+      "region_code": "ma",
+      "region_name": "Morocco",
+      "currency": "MAD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.220Z"
+    },
+    {
+      "region_code": "mm",
+      "region_name": "Myanmar",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.971Z"
+    },
+    {
+      "region_code": "np",
+      "region_name": "Nepal",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.698Z"
+    },
+    {
+      "region_code": "nl",
+      "region_name": "Netherlands",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.295Z"
+    },
+    {
+      "region_code": "nz",
+      "region_name": "New Zealand",
+      "currency": "NZD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.028Z"
+    },
+    {
+      "region_code": "ni",
+      "region_name": "Nicaragua",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.633Z"
+    },
+    {
+      "region_code": "ne",
+      "region_name": "Niger",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.654Z"
+    },
+    {
+      "region_code": "ng",
+      "region_name": "Nigeria",
+      "currency": "NGN",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.350Z"
+    },
+    {
+      "region_code": "no",
+      "region_name": "Norway",
+      "currency": "NOK",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.165Z"
+    },
+    {
+      "region_code": "om",
+      "region_name": "Oman",
+      "currency": "OMR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.173Z"
+    },
+    {
+      "region_code": "ot",
+      "region_name": "Others",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:27.812Z"
+    },
+    {
+      "region_code": "pk",
+      "region_name": "Pakistan",
+      "currency": "PKR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": true,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.574Z"
+    },
+    {
+      "region_code": "ps",
+      "region_name": "Palestinian territories",
+      "currency": "ILS",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.494Z"
+    },
+    {
+      "region_code": "pa",
+      "region_name": "Panama",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.052Z"
+    },
+    {
+      "region_code": "py",
+      "region_name": "Paraguay",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.065Z"
+    },
+    {
+      "region_code": "pe",
+      "region_name": "Peru",
+      "currency": "PEN",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.678Z"
+    },
+    {
+      "region_code": "ph",
+      "region_name": "Philippines",
+      "currency": "PHP",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.752Z"
+    },
+    {
+      "region_code": "pl",
+      "region_name": "Poland",
+      "currency": "PLN",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.731Z"
+    },
+    {
+      "region_code": "pt",
+      "region_name": "Portugal",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.615Z"
+    },
+    {
+      "region_code": "qa",
+      "region_name": "Qatar",
+      "currency": "QAR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.738Z"
+    },
+    {
+      "region_code": "ro",
+      "region_name": "Romania",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.656Z"
+    },
+    {
+      "region_code": "ru",
+      "region_name": "Russia",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.745Z"
+    },
+    {
+      "region_code": "rw",
+      "region_name": "Rwanda",
+      "currency": "RWF",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.761Z"
+    },
+    {
+      "region_code": "sa",
+      "region_name": "Saudi Arabia",
+      "currency": "SAR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.948Z"
+    },
+    {
+      "region_code": "sn",
+      "region_name": "Senegal",
+      "currency": "XOF",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.770Z"
+    },
+    {
+      "region_code": "rs",
+      "region_name": "Serbia",
+      "currency": "RSD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.937Z"
+    },
+    {
+      "region_code": "sc",
+      "region_name": "Seychelles",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.415Z"
+    },
+    {
+      "region_code": "sg",
+      "region_name": "Singapore",
+      "currency": "SGD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.784Z"
+    },
+    {
+      "region_code": "sk",
+      "region_name": "Slovakia",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.907Z"
+    },
+    {
+      "region_code": "si",
+      "region_name": "Slovenia",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.206Z"
+    },
+    {
+      "region_code": "so",
+      "region_name": "Somalia",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.696Z"
+    },
+    {
+      "region_code": "za",
+      "region_name": "South Africa",
+      "currency": "ZAR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.202Z"
+    },
+    {
+      "region_code": "kr",
+      "region_name": "South Korea",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.781Z"
+    },
+    {
+      "region_code": "es",
+      "region_name": "Spain",
+      "currency": "EUR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.240Z"
+    },
+    {
+      "region_code": "lk",
+      "region_name": "Sri Lanka",
+      "currency": "LKR",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.275Z"
+    },
+    {
+      "region_code": "sr",
+      "region_name": "Suriname",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.935Z"
+    },
+    {
+      "region_code": "se",
+      "region_name": "Sweden",
+      "currency": "SEK",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.456Z"
+    },
+    {
+      "region_code": "ch",
+      "region_name": "Switzerland",
+      "currency": "CHF",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.569Z"
+    },
+    {
+      "region_code": "tw",
+      "region_name": "Taiwan",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.910Z"
+    },
+    {
+      "region_code": "tj",
+      "region_name": "Tajikistan",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.379Z"
+    },
+    {
+      "region_code": "th",
+      "region_name": "Thailand",
+      "currency": "THB",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.539Z"
+    },
+    {
+      "region_code": "to",
+      "region_name": "Tonga",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.914Z"
+    },
+    {
+      "region_code": "tt",
+      "region_name": "Trinidad and Tobago",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:28.904Z"
+    },
+    {
+      "region_code": "tn",
+      "region_name": "Tunisia",
+      "currency": "TND",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.630Z"
+    },
+    {
+      "region_code": "tr",
+      "region_name": "Türkiye",
+      "currency": "TRY",
+      "has_60_plus_60": true,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.662Z"
+    },
+    {
+      "region_code": "tm",
+      "region_name": "Turkmenistan",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.381Z"
+    },
+    {
+      "region_code": "ua",
+      "region_name": "Ukraine",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.478Z"
+    },
+    {
+      "region_code": "ae",
+      "region_name": "United Arab Emirates",
+      "currency": "AED",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.647Z"
+    },
+    {
+      "region_code": "us",
+      "region_name": "United States",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.579Z"
+    },
+    {
+      "region_code": "uy",
+      "region_name": "Uruguay",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.072Z"
+    },
+    {
+      "region_code": "uz",
+      "region_name": "Uzbekistan",
+      "currency": "UZS",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.643Z"
+    },
+    {
+      "region_code": "ve",
+      "region_name": "Venezuela",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.324Z"
+    },
+    {
+      "region_code": "vn",
+      "region_name": "Việt Nam",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.327Z"
+    },
+    {
+      "region_code": "ye",
+      "region_name": "Yemen",
+      "currency": "USD",
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "ok",
+      "source": "live",
+      "checked_at": "2026-11-28T11:26:29.817Z"
+    },
+    {
+      "region_code": "zm",
+      "region_name": "Zambia",
+      "currency": null,
+      "has_60_plus_60": false,
+      "has_30_plus_30": false,
+      "status": "unavailable",
+      "source": "catalog",
+      "checked_at": "2026-11-28T11:26:29.400Z"
+    }
+  ]
+}

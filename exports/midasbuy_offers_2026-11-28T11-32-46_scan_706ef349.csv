@@ -1,0 +1,146 @@
+region_code,region_name,currency,has_60_plus_60,has_30_plus_30
+ae,United Arab Emirates,AED,false,false
+af,Afghanistan,AFN,false,false
+al,Albania,EUR,false,false
+am,Armenia,USD,false,false
+ao,Angola,,false,false
+ar,Argentina,,false,false
+at,Austria,EUR,false,false
+au,Australia,AUD,false,false
+az,Azerbaijan,USD,false,false
+ba,Bosnia & Herzegovina,USD,false,false
+bb,Barbados,,false,false
+bd,Bangladesh,BDT,false,false
+be,Belgium,EUR,false,false
+bf,Burkina Faso,,false,false
+bg,Bulgaria,EUR,false,false
+bh,Bahrain,BHD,false,false
+bj,Benin,,false,false
+bn,Brunei,,false,false
+bo,Bolivia,,false,false
+br,Brazil,BRL,false,false
+bs,Bahamas,,false,false
+bt,Bhutan,USD,false,false
+bw,Botswana,,false,false
+by,Belarus,USD,false,false
+bz,Belize,,false,false
+ca,Canada,CAD,false,false
+cf,Central African Republic,,false,false
+ch,Switzerland,CHF,false,false
+cl,Chile,CLP,false,false
+cm,Cameroon,XAF,false,false
+co,Colombia,COP,false,false
+cr,Costa Rica,,false,false
+cy,Cyprus,,false,false
+cz,Czech Republic,CZK,false,false
+de,Germany,EUR,false,false
+dk,Denmark,DKK,false,false
+do,Dominican Republic,,false,false
+dz,Algeria,DZD,false,false
+ec,Ecuador,,false,false
+ee,Estonia,EUR,false,false
+eg,Egypt,EGP,false,false
+es,Spain,EUR,false,false
+et,Ethiopia,ETB,false,false
+fi,Finland,EUR,false,false
+fj,Fiji,,false,false
+fr,France,EUR,false,false
+gb,Great Britain,GBP,false,false
+gd,Grenada,,false,false
+ge,Georgia,USD,false,false
+gr,Greece,,false,false
+gt,Guatemala,,false,false
+gy,Guyana,,false,false
+hk,Hong Kong,HKD,false,false
+hn,Honduras,,false,false
+hr,Croatia,EUR,false,false
+hu,Hungary,,false,false
+id,Indonesia,IDR,false,false
+ie,Ireland,,false,false
+il,Israel,ILS,false,false
+in,India,,false,false
+iq,Iraq,IQD,false,false
+ir,Iran,,false,false
+is,Iceland,,false,false
+it,Italy,EUR,false,false
+jm,Jamaica,,false,false
+jo,Jordan,JOD,false,false
+jp,Japan,,false,false
+ke,Kenya,KES,false,false
+kg,Kyrgyzstan,USD,false,false
+kh,Cambodia,USD,false,false
+kr,South Korea,,false,false
+kw,Kuwait,KWD,false,false
+kz,Kazakhstan,KZT,false,false
+la,Laos,LAK,false,false
+lb,Lebanon,USD,false,false
+lk,Sri Lanka,LKR,false,false
+lt,Lithuania,EUR,false,false
+lu,Luxembourg,,false,false
+lv,Latvia,EUR,false,false
+ly,Libya,LYD,false,false
+ma,Morocco,MAD,false,false
+mc,Monaco,,false,false
+md,Moldova,USD,false,false
+me,Montenegro,USD,false,false
+mg,Madagascar,,false,false
+ml,Mali,,false,false
+mm,Myanmar,USD,false,false
+mn,Mongolia,MNT,false,false
+mo,Macao,MOP,false,false
+mr,Mauritania,USD,false,false
+mt,Malta,,false,false
+mu,Mauritius,USD,false,false
+mv,Maldives,MVR,false,false
+mx,Mexico,MXN,false,false
+my,Malaysia,MYR,false,false
+ne,Niger,,false,false
+ng,Nigeria,NGN,false,false
+ni,Nicaragua,,false,false
+nl,Netherlands,EUR,false,false
+no,Norway,NOK,false,false
+np,Nepal,,false,false
+nz,New Zealand,NZD,false,false
+om,Oman,OMR,false,false
+ot,Others,,false,false
+pa,Panama,,false,false
+pe,Peru,PEN,false,false
+ph,Philippines,PHP,false,false
+pk,Pakistan,PKR,false,true
+pl,Poland,PLN,false,false
+ps,Palestinian territories,ILS,false,false
+pt,Portugal,EUR,false,false
+py,Paraguay,,false,false
+qa,Qatar,QAR,false,false
+ro,Romania,USD,false,false
+rs,Serbia,RSD,false,false
+ru,Russia,USD,false,false
+rw,Rwanda,RWF,false,false
+sa,Saudi Arabia,SAR,false,false
+sc,Seychelles,,false,false
+se,Sweden,SEK,false,false
+sg,Singapore,SGD,false,false
+si,Slovenia,EUR,false,false
+sk,Slovakia,EUR,false,false
+sn,Senegal,XOF,false,false
+so,Somalia,,false,false
+sr,Suriname,,false,false
+sv,El Salvador,,false,false
+th,Thailand,THB,false,false
+tj,Tajikistan,USD,false,false
+tm,Turkmenistan,USD,false,false
+tn,Tunisia,TND,false,false
+to,Tonga,,false,false
+tr,Türkiye,TRY,true,false
+tt,Trinidad and Tobago,,false,false
+tw,Taiwan,,false,false
+ua,Ukraine,USD,false,false
+us,United States,USD,false,false
+uy,Uruguay,,false,false
+uz,Uzbekistan,UZS,false,false
+ve,Venezuela,,false,false
+vn,Việt Nam,,false,false
+xk,Kosovo,,false,false
+ye,Yemen,USD,false,false
+za,South Africa,ZAR,false,false
+zm,Zambia,,false,false

@@ -1,0 +1,6 @@
+{
+  "name": "Midasbuy Offer Monitor",
+  "description": "Live Midasbuy PUBG Mobile regional scanner for 60+60 and 30+30 UC bonus offers with clean CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
